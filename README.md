@@ -3,7 +3,7 @@
   <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！"></a>
   <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀"></a>
   <h1>GPT memes</h1>
-  <p><strong>GPT娘随聊表情</strong><br>龙娘陪你聊日常，也陪你抓 bug。</p>
+  <p><strong>GPT娘随聊表情</strong><br>龙娘陪你聊日常，也陪你抓 bug。<br>GPT 龙娘形象出处 · <a href="https://space.bilibili.com/4168597"><strong>ZipZipPipe 老师</strong>（B 站）</a></p>
   <p>
     <a href="#chatgpt"><img src="docs/images/nav-chatgpt.svg" width="48%" alt="ChatGPT 接入"></a>
     <a href="#codex"><img src="docs/images/nav-codex.svg" width="48%" alt="Codex 安装"></a><br>

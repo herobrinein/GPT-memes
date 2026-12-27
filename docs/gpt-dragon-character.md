@@ -1,9 +1,11 @@
 # 龙娘与表情设计
 
+GPT 龙娘的形象原设来自 [ZipZipPipe 老师](https://space.bilibili.com/4168597)。本项目根据这一形象制作了聊天用的 Q 版表情。
+
 GPT 娘采用白紫配色、银白长发、紫瞳、一对弯曲龙角、尖耳、淡紫龙翼和鳞尾。发饰与腰饰使用六环结。表情依据项目作者提供的角色参考图，用图像生成工具逐张绘制和修订。
 
 动作也参与表达情绪。“被发现了！”用龙尾遮住嘴，“我坐好了”把尾巴盘成软凳，“好紧张…”则把尾尖攥在手里。工作场景也有先后顺序，找到原因、验证修复和检查通过分别有自己的图。
 
-本项目的选图方式受到 [DSH meme](https://github.com/yyh-001/dsh-meme-packs) 启发。图像使用独立的 [GPT 娘图库](https://github.com/herobrinein/gpt-chat-stickers)，没有打包参考项目的表情。公开参考线索见 [B 站视频简介](https://www.bilibili.com/video/BV1q7a16gEr1/)。原始参考图的具体作者未确认，欢迎提供可核实的署名信息。
+本项目的选图方式受到 [DSH meme](https://github.com/yyh-001/dsh-meme-packs) 启发。图像使用独立的 [GPT 娘图库](https://github.com/herobrinein/gpt-chat-stickers)，没有打包参考项目的表情。另见[相关同人视频的角色署名](https://www.bilibili.com/video/BV1q7a16gEr1/)。
 
 这是社区同人项目，与 OpenAI 无官方隶属关系。MIT 许可适用于程序代码和文档。使用角色、图像和品牌标识时，请另行确认相应授权。
