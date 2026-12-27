@@ -1,5 +1,7 @@
 # GPT娘随聊表情 · 便携配置
 
+GPT 龙娘形象出处 · [ZipZipPipe 老师（B 站）](https://space.bilibili.com/4168597)
+
 适合能加载 Agent Plugins 1.0 的宿主。插件用 `plugin.json` 声明信息，用 `mcp.json` 连接公开图片服务，用 `skills/expressive-chat` 选择合适的表情。配置中没有绑定个人账号。宿主能否导入包、发现工具和渲染卡片，取决于客户端及账号功能。
 
 普通 ChatGPT 如果可以添加自定义 MCP 连接，可直接使用以下地址并选择无认证。

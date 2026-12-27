@@ -1,5 +1,7 @@
 # 图片服务 · Cloudflare Workers
 
+GPT 龙娘形象出处 · [ZipZipPipe 老师（B 站）](https://space.bilibili.com/4168597)
+
 运行需要 Node.js 22.12+ 和 npm。以下命令在本目录内执行。源码仓库从 `worker/` 进入，独立下载包从 `chat-memes-images/` 进入。
 
 ```sh

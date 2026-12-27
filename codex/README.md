@@ -1,5 +1,7 @@
 # GPT娘随聊表情 · Codex 离线版
 
+GPT 龙娘形象出处 · [ZipZipPipe 老师（B 站）](https://space.bilibili.com/4168597)
+
 下载 Release 的 `GPT-memes-Codex.zip`，解压后在含有 `plugin.json` 的目录运行。需要 Python 3.9 或更高版本。源码仓库的 `codex/` 目录只存放源文件，开发者可按主 README 从源码构建安装包。
 
 | 操作 | macOS / Linux | Windows |
