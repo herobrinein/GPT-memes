@@ -1,51 +1,77 @@
 <div align="center">
-  <a href="https://github.com/herobrinein/gpt-chat-stickers">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀">
-  </a>
-  <h1>GPT memes ｜ GPT娘随聊表情</h1>
-  <p><strong>早上互道早安，白天一起抓 bug，测试通过了就盖个章。</strong><br>让白紫龙娘跟着聊天的语气，挑一张恰到好处的表情。</p>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！"></a>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！"></a>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀"></a>
+  <h1>GPT memes</h1>
+  <p><strong>GPT娘随聊表情</strong><br>龙娘陪你聊日常，也陪你抓 bug。</p>
+  <p>
+    <a href="#chatgpt"><img src="docs/images/nav-chatgpt.svg" width="48%" alt="ChatGPT 接入"></a>
+    <a href="#codex"><img src="docs/images/nav-codex.svg" width="48%" alt="Codex 安装"></a><br>
+    <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="docs/images/nav-gallery.svg" width="48%" alt="看全部表情"></a>
+    <a href="docs/maintenance.md"><img src="docs/images/nav-maintenance.svg" width="48%" alt="自建与扩充"></a>
+  </p>
   <p>
     <a href="https://github.com/herobrinein/GPT-memes/releases/latest"><img src="https://img.shields.io/github/v/release/herobrinein/GPT-memes?style=flat-square&amp;label=Release&amp;color=8656bc" alt="最新版本"></a>
     <a href="https://github.com/herobrinein/gpt-chat-stickers"><img src="https://img.shields.io/badge/Stickers-55-b66b98?style=flat-square" alt="55 张贴纸"></a>
-    <a href="plugin/"><img src="https://img.shields.io/badge/ChatGPT-MCP-438779?style=flat-square" alt="ChatGPT MCP"></a>
-    <a href="codex/"><img src="https://img.shields.io/badge/Codex-Offline-5966ad?style=flat-square" alt="Codex 离线版"></a>
   </p>
-  <p><a href="#chatgpt">ChatGPT 接入</a>　·　<a href="#codex">Codex 安装</a>　·　<a href="https://github.com/herobrinein/gpt-chat-stickers#readme">看全部表情</a>　·　<a href="docs/maintenance.md">自建与扩充</a></p>
 </div>
 
 ## 同一个 bug，四种心情
 
-你说「改完还是报错」，龙娘先去查。等她抓到那只小虫，还有测试要跑。只有测试真的通过了，她才会拿出印章。
+> **USER：** 嘿！GPT，为什么还会报错？
 
-<table>
-  <tr>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-fix.png" width="164" alt="这个我来查"><br><strong>开始排查</strong><br><sub>先复现一下。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-cause.png" width="164" alt="找到原因了！"><br><strong>找到原因</strong><br><sub>空数组少了一次判断。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-test.png" width="164" alt="测试中"><br><strong>验证修复</strong><br><sub>再跑一遍边界用例。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/done-pass.png" width="164" alt="检查通过"><br><strong>检查通过</strong><br><sub>这次全绿了！</sub></td>
-  </tr>
-</table>
+**Codex：** 我先查查……找到 bug 了！修复测试一下！完成啦！
 
-上面是一段对话示例。日常默认每轮完整回复配一张图，遇到严格的代码、JSON 或命令输出就跳过。你也可以随时说「只用 emoji」或「关闭表情」。
+<p align="center">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-fix.png" width="23%" alt="这个我来查">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-cause.png" width="23%" alt="找到原因了！">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-test.png" width="23%" alt="测试中">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/done-pass.png" width="23%" alt="检查通过">
+</p>
+
+上面是一段对话示例。日常每轮完整回复配一张图，你也可以说「只用 emoji」或「关闭表情」来关闭配图。
 
 ## 快速开始
 
 <a id="chatgpt"></a>
 ### ChatGPT · 聊天里的图片卡片
 
-如果你的客户端和账号支持添加自定义 MCP 服务，在连接设置中填入下面的地址，选择**无认证**。
+**只在 ChatGPT 里聊天，无需下载任何文件。** 你的账号和工作区需要支持添加自定义 MCP 服务器。
+
+#### 1. 添加自定义 MCP 服务器
+
+打开 [ChatGPT 插件页](https://chatgpt.com/plugins)，点击右上角的「添加」，选择「添加自定义 MCP 服务器」。
+
+<p align="center">
+  <a href="docs/images/chatgpt-add-mcp.png"><img src="docs/images/chatgpt-add-mcp.png" width="320" alt="ChatGPT 插件页的添加菜单，最后一项是添加自定义 MCP 服务器"></a>
+</p>
+
+#### 2. 填写连接信息
+
+名称可以填 `GPT-memes`，连接选择「服务器 URL」，复制下面的地址，身份验证选择「无需身份验证」。
 
 ```text
 https://chat-memes-images.herobrinechnishere.workers.dev/mcp
 ```
 
-1. 保存连接，在新聊天中启用「随聊表情图片服务」。
-2. 试发一句 **「请用随聊表情给我发一张『谢谢你呀』。」** 预期能看到龙娘双手捧着小礼盒。
-3. 想让龙娘主动选图，可以把[这段表情偏好](plugin/instructions/chatgpt.txt)加入自定义指令，保留原有的其他内容。
+<p align="center">
+  <a href="docs/images/chatgpt-configure-mcp.png"><img src="docs/images/chatgpt-configure-mcp.png" width="520" alt="GPT-memes 配置示例，服务器地址以 /mcp 结尾，身份验证选无需身份验证"></a>
+</p>
 
-已有连接的用户可以刷新工具后新开聊天。想查看当前版本和表情数量，打开[服务状态页](https://chat-memes-images.herobrinechnishere.workers.dev/health)。卡片需要宿主支持 MCP Apps，图片无法显示时可用 emoji。
+阅读风险提示，确认信任该服务后，勾选「我已了解，并希望继续」，点击「创建为插件」，按提示完成安装。
+
+#### 3. 和龙娘打个招呼
+
+新开聊天，输入 `@` 选中刚添加的插件，试试说 **「请用随聊表情发一张『来啦！』」**。
+
+想让龙娘主动选图，把[这段表情偏好](plugin/instructions/chatgpt.txt)追加到 ChatGPT 的自定义指令里。下次说一句「你好呀～」，她就可能探出头来打招呼。
+
+<p align="center">
+  <a href="docs/images/chatgpt-ios.png"><img src="docs/images/chatgpt-ios.png" width="268" alt="ChatGPT 手机端截图，用户说你好呀，龙娘从门后探出头来，配字为来啦！"></a><br>
+  <sub>「你好呀～」　「来啦！」</sub>
+</p>
+
+已有连接的用户可以刷新工具后新开聊天。[服务状态页](https://chat-memes-images.herobrinechnishere.workers.dev/health)可查看版本和表情数量。图片卡片需要客户端支持 MCP Apps，无法显示时可用 emoji。
 
 <a id="codex"></a>
 ### Codex · 离线也能用
