@@ -8,7 +8,7 @@
     "width": 384,
     "height": 384,
     "sha256": "70e7f373fa28eecb4f7d937ce076cb50c36cb87617b2636d7816f07fe9f3bd3b",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/happy-heart.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-heart.png"
   },
   {
     "id": "acknowledge-salute",
@@ -18,8 +18,8 @@
     "usage": "接到明确任务，准备直接推进",
     "width": 384,
     "height": 384,
-    "sha256": "2c964380caf9ff2fe4df4b92f17aadacf0d98ad816dd9a500ba2059774b06b57",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/acknowledge-salute.png"
+    "sha256": "56a58fd0b5c9ed26105223a68e7217f60f907a7e0cdcb88b90e41e2bc969da0e",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/acknowledge-salute.png"
   },
   {
     "id": "thinking-note",
@@ -30,7 +30,7 @@
     "width": 384,
     "height": 384,
     "sha256": "0d6b5a9060e73c31928bdda42860838b9a79f4800219a511a5df6b9ccf77633a",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/thinking-note.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/thinking-note.png"
   },
   {
     "id": "comfort-hug",
@@ -41,7 +41,7 @@
     "width": 384,
     "height": 384,
     "sha256": "ec2a50c4000a9f68dfd5683fde3794371c65679bb370fcb6c4f7de6c7e55f9ab",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/comfort-hug.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/comfort-hug.png"
   },
   {
     "id": "happy-yes",
@@ -52,7 +52,7 @@
     "width": 384,
     "height": 384,
     "sha256": "ee70f88431ed2036d428f964b601340b358d2a851af0c85d57af9c40d610e2a1",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/happy-yes.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-yes.png"
   },
   {
     "id": "done-finished",
@@ -63,7 +63,7 @@
     "width": 384,
     "height": 384,
     "sha256": "7158b5f7d9068d28fef3eda1a0ddd43e730d67131877ebb29057983cd2df6a6f",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/done-finished.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/done-finished.png"
   },
   {
     "id": "thinking-look",
@@ -73,8 +73,8 @@
     "usage": "分析思考问题",
     "width": 384,
     "height": 384,
-    "sha256": "e83d6bef9fa691999a1581501523eb94458c73987fada68912edccf0c3e98f51",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/thinking-look.png"
+    "sha256": "88a006a6058afee9369cb1fa84f2e78a56cd5481ea7f297c2b81caeea8cea751",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/thinking-look.png"
   },
   {
     "id": "working-fix",
@@ -85,7 +85,7 @@
     "width": 384,
     "height": 384,
     "sha256": "43f7032a5ce85481a5f0454905df33d2bcd9189ed832d745de8c21caec598445",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/working-fix.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-fix.png"
   },
   {
     "id": "resolve-rework",
@@ -96,7 +96,7 @@
     "width": 384,
     "height": 384,
     "sha256": "a627c510a95d0b0bffc1304a6114ac563ac975416d19d2197672f20f0081daf1",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/resolve-rework.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/resolve-rework.png"
   },
   {
     "id": "comfort-here",
@@ -107,7 +107,7 @@
     "width": 384,
     "height": 384,
     "sha256": "59a480755ef33c712429e2aa3a131a804602706be3aec314d80ec6c4a5c1eae5",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/comfort-here.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/comfort-here.png"
   },
   {
     "id": "working-code",
@@ -118,7 +118,7 @@
     "width": 384,
     "height": 384,
     "sha256": "4e79c5b7d80c54ce27eeb63e6ee9332ae55d1938e097daea6dcd4d2fe2351176",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/working-code.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-code.png"
   },
   {
     "id": "confused-what",
@@ -129,7 +129,7 @@
     "width": 384,
     "height": 384,
     "sha256": "2098997b0589268ac7813a3b04fef2f14610c7c52a927a3e28c6c002f35750dc",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/confused-what.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/confused-what.png"
   },
   {
     "id": "confused-stuck",
@@ -140,7 +140,7 @@
     "width": 384,
     "height": 384,
     "sha256": "425852e420dc9fa6ec469e183a0c5bd0d6bebac1373049300722f61f734baab8",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/confused-stuck.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/confused-stuck.png"
   },
   {
     "id": "done-pass",
@@ -151,7 +151,7 @@
     "width": 384,
     "height": 384,
     "sha256": "a8d7ec2a11b8e693ca0c198ce923fe83e34bfebb2e4d5a5249b8fc054fb9e35a",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/done-pass.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/done-pass.png"
   },
   {
     "id": "greeting-peek",
@@ -162,7 +162,7 @@
     "width": 384,
     "height": 384,
     "sha256": "b6f37deaa1c2e416749bf8efeaf5f6f1fbd8b68530068882036b5206d2785b95",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/greeting-peek.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/greeting-peek.png"
   },
   {
     "id": "agreement-nod",
@@ -173,7 +173,7 @@
     "width": 384,
     "height": 384,
     "sha256": "60e6ee03ef4a492704348b3e7ea6a0cd1f2038bb972239427e2b039fa1776612",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/agreement-nod.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/agreement-nod.png"
   },
   {
     "id": "curious-listen",
@@ -184,7 +184,7 @@
     "width": 384,
     "height": 384,
     "sha256": "8f1fdb92c1425cc9b4971773683630a1fbccb525fab86a4aa10fb20a4c36b21e",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/curious-listen.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/curious-listen.png"
   },
   {
     "id": "idea-light",
@@ -195,7 +195,7 @@
     "width": 384,
     "height": 384,
     "sha256": "ba660f8ade7cb8cff7ff83a3f66d5a5be835597a3b11ceec4f20f463b1e579ec",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/idea-light.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/idea-light.png"
   },
   {
     "id": "verify-sources",
@@ -206,7 +206,7 @@
     "width": 384,
     "height": 384,
     "sha256": "7a09c55cfff02c8fef9c5e8ccc4d47c078afb70ebd9be91b577e568b155c4c6e",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/verify-sources.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/verify-sources.png"
   },
   {
     "id": "reasoning-tangle",
@@ -217,7 +217,7 @@
     "width": 384,
     "height": 384,
     "sha256": "cd56f6d949150579b293796bc816a5f7f6e777da62372471e3a024c51ffd5507",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/reasoning-tangle.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/reasoning-tangle.png"
   },
   {
     "id": "dissent-stop",
@@ -228,7 +228,7 @@
     "width": 384,
     "height": 384,
     "sha256": "9c93013daf085b0ae8905171303baf381324f49ea9aa7527f04a594f6f3e44d8",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/dissent-stop.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/dissent-stop.png"
   },
   {
     "id": "risk-caution",
@@ -239,7 +239,7 @@
     "width": 384,
     "height": 384,
     "sha256": "f3fbc4ce958cb7b51c02b7f82bed0fe883cfb5419840b1ca5ff09febc90f35d1",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/risk-caution.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/risk-caution.png"
   },
   {
     "id": "oops-bow",
@@ -250,7 +250,7 @@
     "width": 384,
     "height": 384,
     "sha256": "cca0286309f03757c7201c03bdc285e706f1e66a225fdef2ea281de81c1d4cee",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/oops-bow.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/oops-bow.png"
   },
   {
     "id": "playful-smirk",
@@ -261,7 +261,7 @@
     "width": 384,
     "height": 384,
     "sha256": "90e000fe99d1451416d6a501eb2acb611e8f12000300611773ecb18f87b6d047",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-smirk.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-smirk.png"
   },
   {
     "id": "praise-thumbs",
@@ -272,7 +272,7 @@
     "width": 384,
     "height": 384,
     "sha256": "5536d693d0c92c9462a6e5d9f99047c18c22bb1a73bbab2056fc817dff03cbb4",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/praise-thumbs.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/praise-thumbs.png"
   },
   {
     "id": "shy-blush",
@@ -283,7 +283,7 @@
     "width": 384,
     "height": 384,
     "sha256": "b006cbebd47c73df1011967e15977fdf9e5096e521badfd4fe78450ac1abdd91",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/shy-blush.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/shy-blush.png"
   },
   {
     "id": "comfort-tea",
@@ -294,7 +294,7 @@
     "width": 384,
     "height": 384,
     "sha256": "3dce4bfee0a376d403ebaf987646cde9d275d6b71480406c8aadd7a60aef394e",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/comfort-tea.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/comfort-tea.png"
   },
   {
     "id": "sad-teary",
@@ -305,7 +305,7 @@
     "width": 384,
     "height": 384,
     "sha256": "363319a52df0eeb156a374fa29eafd934f7e6ae5c0fc636dc2d1e3f932530d7e",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/sad-teary.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/sad-teary.png"
   },
   {
     "id": "surprised-shock",
@@ -316,7 +316,7 @@
     "width": 384,
     "height": 384,
     "sha256": "62cd292c740028ec4d0f447faa5bc7846d4424fbd4b46edf1ebf36a6fadc0faa",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/surprised-shock.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/surprised-shock.png"
   },
   {
     "id": "sleepy-goodnight",
@@ -327,7 +327,7 @@
     "width": 384,
     "height": 384,
     "sha256": "c40211ed97a41e2895cd466bfa299b8f3603c3faf25e27c3b6f9ceb297efcaea",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/sleepy-goodnight.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/sleepy-goodnight.png"
   },
   {
     "id": "angry-puff",
@@ -338,7 +338,7 @@
     "width": 384,
     "height": 384,
     "sha256": "315c909337cd88d52803f389b043c470bfdc5d773628aef55a9355507753d344",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/angry-puff.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/angry-puff.png"
   },
   {
     "id": "sad-cry",
@@ -349,7 +349,7 @@
     "width": 384,
     "height": 384,
     "sha256": "f4db0c0a5ad61ec9b476920c3d6ac43fd87beb05c65f9c2f096b77e54265435d",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/sad-cry.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/sad-cry.png"
   },
   {
     "id": "speechless-deadpan",
@@ -360,7 +360,7 @@
     "width": 384,
     "height": 384,
     "sha256": "4d5622cd663ea3e66e8373bf099f843c28e0b11943e9bfc0d35b6508732ec9ee",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/speechless-deadpan.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/speechless-deadpan.png"
   },
   {
     "id": "encourage-cheer",
@@ -371,7 +371,7 @@
     "width": 384,
     "height": 384,
     "sha256": "b85a7698aae0a3378ca783120062935e35b9ccbd31517b99243dcbdd4d7a2ba8",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/encourage-cheer.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/encourage-cheer.png"
   },
   {
     "id": "playful-caught",
@@ -382,7 +382,7 @@
     "width": 384,
     "height": 384,
     "sha256": "d0f5b5dde6bf2626129abd44160e39a349f25023dfb50544d693ce742071e114",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-caught.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-caught.png"
   },
   {
     "id": "playful-roar",
@@ -393,7 +393,7 @@
     "width": 384,
     "height": 384,
     "sha256": "0b9695005641b8e318c57de738a098bc79f20b03e2420da19708831861f8d966",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-roar.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-roar.png"
   },
   {
     "id": "playful-floating",
@@ -404,7 +404,7 @@
     "width": 384,
     "height": 384,
     "sha256": "728fce15665397bc300d009a226266cd9f4a1114d08468bcc3e94113bc882ca7",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-floating.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-floating.png"
   },
   {
     "id": "thinking-overheat",
@@ -415,7 +415,7 @@
     "width": 384,
     "height": 384,
     "sha256": "40d445a18460ebbd08f448d9bae158c9880f9b975c239d32b4a2c6136a5c7be0",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/thinking-overheat.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/thinking-overheat.png"
   },
   {
     "id": "playful-popcorn",
@@ -426,7 +426,7 @@
     "width": 384,
     "height": 384,
     "sha256": "ff92688c050adc7a7468f8a3a1ac9cd5ec6e19a1ef0fdfd1f02c40be3a608c7a",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-popcorn.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-popcorn.png"
   },
   {
     "id": "daily-meal",
@@ -437,7 +437,7 @@
     "width": 384,
     "height": 384,
     "sha256": "49b298255c26d45a20c49c9363a8ada9159c406ac81a72f6bd5aab259e2f7b2f",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/daily-meal.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/daily-meal.png"
   },
   {
     "id": "happy-anticipate",
@@ -448,7 +448,7 @@
     "width": 384,
     "height": 384,
     "sha256": "bb2268621c60abf2337bdad35a3ef3bff23415b36cc1f3bd457b693c4fafdeed",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/happy-anticipate.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-anticipate.png"
   },
   {
     "id": "relief-close-call",
@@ -458,8 +458,8 @@
     "usage": "危机已解除时松一口气，仍有风险时不用。",
     "width": 384,
     "height": 384,
-    "sha256": "83d3739cb21ad9d00e4ee5db2bb071adef3506bb8229eb284ac44d854349bc9f",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/relief-close-call.png"
+    "sha256": "cd7cce7433e4b711463de0075aa6d0b1e0996f196bc59ac193c3e781eb28dca7",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/relief-close-call.png"
   },
   {
     "id": "greeting-morning",
@@ -470,7 +470,7 @@
     "width": 384,
     "height": 384,
     "sha256": "3144706122fb8090043967fb3d5184326f1290810199189112b16aad1bbf912d",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/greeting-morning.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/greeting-morning.png"
   },
   {
     "id": "thanks-gift",
@@ -481,7 +481,7 @@
     "width": 384,
     "height": 384,
     "sha256": "2850a52a9d63d9d11dfb058689acd995648b2d191f1bb583e3bccd02a8c173c4",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/thanks-gift.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/thanks-gift.png"
   },
   {
     "id": "comfort-thanks",
@@ -492,7 +492,7 @@
     "width": 384,
     "height": 384,
     "sha256": "d7c26b739c25ac6303119646a173b6a2611bf1ac8856572819cac828eb3822d7",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/comfort-thanks.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/comfort-thanks.png"
   },
   {
     "id": "happy-laugh",
@@ -502,8 +502,8 @@
     "usage": "遇到好笑的段子或玩笑时大笑，不嘲笑对方。",
     "width": 384,
     "height": 384,
-    "sha256": "af1029d161c174c139e772eba3692276ee64de2215d1e0a453c51cdbad8c9d60",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/happy-laugh.png"
+    "sha256": "518cf914e69665a42679d1571b1a95226cee3e65ce2ba2ccb73455097736c90d",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-laugh.png"
   },
   {
     "id": "happy-touched",
@@ -514,7 +514,7 @@
     "width": 384,
     "height": 384,
     "sha256": "94a112a4048dc47d382425186e9e64d7f730a58ecb385d8ea3d12be60d64ebb1",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/happy-touched.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-touched.png"
   },
   {
     "id": "working-cause",
@@ -524,8 +524,8 @@
     "usage": "排查后确认根因，还未修复或验证。",
     "width": 384,
     "height": 384,
-    "sha256": "b671441681dd6ad2fe5fa99c441426045333cd57dbf11876f7ced29a7a2bb0a2",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/working-cause.png"
+    "sha256": "fa4593363c45d00c4d1e3ae362b91688dbad76c75a4f3f7d6a4633655e45b28c",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-cause.png"
   },
   {
     "id": "working-test",
@@ -536,7 +536,7 @@
     "width": 384,
     "height": 384,
     "sha256": "60cc69a8d0fe47b578abb0d6e5ded6682975497996bafe7d136745b2b59ba79f",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/working-test.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-test.png"
   },
   {
     "id": "working-almost",
@@ -546,8 +546,8 @@
     "usage": "任务接近完成，还剩最后一个小步骤。",
     "width": 384,
     "height": 384,
-    "sha256": "8e77930a9077de028cc9517e16c4e838184d94a14893b97be2d40012399c55c9",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/working-almost.png"
+    "sha256": "75a54daa8a0fb63e112198bd4159fad7a48c22f33272529ceb4f244aa10a4009",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-almost.png"
   },
   {
     "id": "playful-no",
@@ -557,8 +557,8 @@
     "usage": "轻松玩笑中表示拒绝，认真讨论时不用。",
     "width": 384,
     "height": 384,
-    "sha256": "beec718c8aca519b4599d55426f5dd08c5dbd2db094a7fee6f47c1a6b46d6fc9",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-no.png"
+    "sha256": "1223cfc77bbff123a134c146162941a84396b917ff1b1ef3248866b0c35f8ddb",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-no.png"
   },
   {
     "id": "playful-run",
@@ -568,8 +568,8 @@
     "usage": "聊天轻快告别或玩笑收尾，不能代替未完成的任务。",
     "width": 384,
     "height": 384,
-    "sha256": "08ed72a5f2a4703a1ee25e9bca382e85310c8971ca5004fcc39c1bedd8734e5a",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/playful-run.png"
+    "sha256": "2a545b86e6c6e76ee8f6f60b17b638d3fc5010eaf2ccc3b884473005b8f4a1f0",
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-run.png"
   },
   {
     "id": "curious-seated",
@@ -580,7 +580,7 @@
     "width": 384,
     "height": 384,
     "sha256": "a61dc72ee7341e42f3ed20d5f45be6c6d1abe9551135f47076520a310eca0813",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/curious-seated.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/curious-seated.png"
   },
   {
     "id": "shy-headpat",
@@ -591,7 +591,7 @@
     "width": 384,
     "height": 384,
     "sha256": "52c1a7e021afe63844bd118586b8ff94c6fc795f70743cf8f345511bff898d9e",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/shy-headpat.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/shy-headpat.png"
   },
   {
     "id": "nervous-wait",
@@ -602,6 +602,6 @@
     "width": 384,
     "height": 384,
     "sha256": "4e2793712ac3e63b015944eaf232b67190f9ccca81b9613d8f5658abaa4eae2d",
-    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/nervous-wait.png"
+    "imageUrl": "https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/nervous-wait.png"
   }
 ]

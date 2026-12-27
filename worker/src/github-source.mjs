@@ -3,7 +3,7 @@ import catalog from './catalog.json' with {type:'json'};
 const byId = new Map(catalog.map(item => [item.id, item]));
 const cache = new Map();
 const inFlight = new Map();
-const PREFIX = 'https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/647e299739bcc3b500d8fd07e492b67e700bca3a/stickers/';
+const PREFIX = 'https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/';
 // A fallback is allowed only for the same repository, ID and expected digest.
 const MAIN_PREFIX = PREFIX.replace(/\/[a-f0-9]{40}\/stickers\/$/, '/main/stickers/');
 const [, repository, release] = new URL(PREFIX).pathname.match(/^\/([^/]+\/[^/]+)\/(main|[a-f0-9]{40})\/stickers\/$/);
@@ -62,7 +62,7 @@ async function readVerifiedPng(item, url, fetcher, signal) {
     const api = url.startsWith('https://api.github.com/');
     const response = await fetcher(url, {
       method:'GET', redirect:'manual', credentials:'omit', signal,
-      headers:{Accept:api ? RAW_MEDIA : 'image/png', 'User-Agent':'chat-memes-images/0.6.2'},
+      headers:{Accept:api ? RAW_MEDIA : 'image/png', 'User-Agent':'chat-memes-images/0.6.3'},
     });
     if (response.status >= 300 && response.status < 400) throw new Error('UNEXPECTED_REDIRECT');
     if (!response.ok) throw new Error('HTTP_' + response.status);
