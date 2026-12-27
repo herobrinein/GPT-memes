@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://github.com/herobrinein/gpt-chat-stickers">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！">
-    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀">
+    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！">
+    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！">
+    <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀">
   </a>
   <h1>GPT memes ｜ GPT娘随聊表情</h1>
   <p><strong>早上互道早安，白天一起抓 bug，测试通过了就盖个章。</strong><br>让白紫龙娘跟着聊天的语气，挑一张恰到好处的表情。</p>
@@ -21,10 +21,10 @@
 
 <table>
   <tr>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-fix.png" width="164" alt="这个我来查"><br><strong>开始排查</strong><br><sub>先复现一下。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-cause.png" width="164" alt="找到原因了！"><br><strong>找到原因</strong><br><sub>空数组少了一次判断。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/working-test.png" width="164" alt="测试中"><br><strong>验证修复</strong><br><sub>再跑一遍边界用例。</sub></td>
-    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/done-pass.png" width="164" alt="检查通过"><br><strong>检查通过</strong><br><sub>这次全绿了！</sub></td>
+    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-fix.png" width="164" alt="这个我来查"><br><strong>开始排查</strong><br><sub>先复现一下。</sub></td>
+    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-cause.png" width="164" alt="找到原因了！"><br><strong>找到原因</strong><br><sub>空数组少了一次判断。</sub></td>
+    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-test.png" width="164" alt="测试中"><br><strong>验证修复</strong><br><sub>再跑一遍边界用例。</sub></td>
+    <td width="25%" align="center"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/done-pass.png" width="164" alt="检查通过"><br><strong>检查通过</strong><br><sub>这次全绿了！</sub></td>
   </tr>
 </table>
 
@@ -104,7 +104,7 @@ python3 -m unittest discover -s tests -v
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/7edac0f1fe4c9228c2e77151f304eac33a051bb3/stickers/curious-seated.png" width="118" alt="我坐好了">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/curious-seated.png" width="118" alt="我坐好了">
   <p>灵感来自 <a href="https://github.com/yyh-001/dsh-meme-packs">DSH meme</a>。谢谢每一位给龙娘想新表情的人。</p>
   <sub>社区同人项目，与 OpenAI 无官方隶属关系。<a href="LICENSE">代码与文档采用 MIT 许可</a> · <a href="docs/gpt-dragon-character.md">角色与图片说明</a></sub>
 </div>
