@@ -1,0 +1,26 @@
+# Downloads and package output
+/.cache/
+/dist/
+**/node_modules/
+**/.wrangler/
+/worker/dist/
+/worker/src/widget-generated.mjs
+/worker/*verification.json
+/artifacts/
+__pycache__/
+*.py[cod]
+*.zip
+*.tar.gz
+*.bundle
+*.log
+.DS_Store
+# Personal connections, credentials and IDE settings
+.app.json
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+.vscode/
+.idea/

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "herobrinein"
+  },
+  "description": "GPT龙娘 Q 版表情图库，按聊天语境选用图片，支持 emoji 兜底，并提供 ChatGPT 与 Codex 的常驻指令。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "defaultPrompt": [
+          "开启每次回复一个表情，图片优先，无法显示图片时用 emoji。",
+          "把表情切换为 emoji 模式。",
+          "关闭表情模式。"
+        ],
+        "developerName": "herobrinein",
+        "displayName": "GPT娘随聊表情",
+        "longDescription": "按语境选择白紫龙娘的 Q 版表情。普通聊天使用已连接的 MCP 图片服务，Codex 离线包通过 Markdown 显示本地 PNG。",
+        "shortDescription": "GPT龙娘陪你聊天和写代码"
+      }
+    }
+  },
+  "keywords": [
+    "meme",
+    "emoji",
+    "conversation",
+    "codex",
+    "表情包"
+  ],
+  "license": "MIT",
+  "name": "chat-memes",
+  "version": "0.6.2",
+  "repository": "https://github.com/herobrinein/GPT-memes"
+}

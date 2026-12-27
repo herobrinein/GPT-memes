@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>随聊表情</title>
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;padding:4px;background:transparent;overflow:hidden}
+    figure{margin:0;width:min(224px,100%);text-align:center}
+    img{display:block;width:100%;height:auto;object-fit:contain}
+    [hidden]{display:none!important}
+    #status{font-size:13px;line-height:1.4;opacity:.72;margin:8px 0}
+    #fallback{font-size:36px;margin:12px 0}
+  </style>
+</head>
+<body data-image-state="waiting">
+  <figure aria-label="GPT 龙娘聊天表情">
+    <img id="sticker" hidden alt="GPT 龙娘表情">
+    <div id="fallback" hidden></div>
+    <p id="status" role="status">正在加载表情…</p>
+  </figure>
+  <script type="module">/*WIDGET_SCRIPT*/</script>
+</body>
+</html>

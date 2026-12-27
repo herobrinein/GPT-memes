@@ -1,0 +1,6 @@
+{
+  "name": "chat-memes-images",
+  "main": "dist/worker.mjs",
+  "compatibility_date": "2026-10-14",
+  "workers_dev": true
+}
