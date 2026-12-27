@@ -1,7 +1,7 @@
 <div align="center">
-  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！"></a>
-  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！"></a>
-  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀"></a>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/playful-roar.png" width="24%" alt="龙娘装凶，嗷呜！"></a>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/happy-anticipate.png" width="31%" alt="龙娘趴在桌边，好期待！"></a>
+  <a href="https://github.com/herobrinein/gpt-chat-stickers#readme"><img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/thanks-gift.png" width="24%" alt="龙娘捧着礼物，谢谢你呀"></a>
   <h1>GPT memes</h1>
   <p><strong>GPT娘随聊表情</strong><br>龙娘陪你聊日常，也陪你抓 bug。<br>GPT 龙娘形象出处 · <a href="https://space.bilibili.com/4168597"><strong>ZipZipPipe 老师</strong>（B 站）</a></p>
   <p>
@@ -23,10 +23,10 @@
 **Codex：** 我先查查……找到 bug 了！修复测试一下！完成啦！
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-fix.png" width="23%" alt="这个我来查">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-cause.png" width="23%" alt="找到原因了！">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/working-test.png" width="23%" alt="测试中">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/done-pass.png" width="23%" alt="检查通过">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/working-fix.png" width="23%" alt="这个我来查">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/working-cause.png" width="23%" alt="找到原因了！">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/working-test.png" width="23%" alt="测试中">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/done-pass.png" width="23%" alt="检查通过">
 </p>
 
 上面是一段对话示例。日常每轮完整回复配一张图，你也可以说「只用 emoji」或「关闭表情」来关闭配图。
@@ -130,7 +130,7 @@ python3 -m unittest discover -s tests -v
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/8dca7eaa8de6d2431126dea2f18bb69f0e89d76c/stickers/curious-seated.png" width="118" alt="我坐好了">
+  <img src="https://raw.githubusercontent.com/herobrinein/gpt-chat-stickers/c9eab35c471088b5968f4e70f7953ef6b77ead58/stickers/curious-seated.png" width="118" alt="我坐好了">
   <p>灵感来自 <a href="https://github.com/yyh-001/dsh-meme-packs">DSH meme</a>。谢谢每一位给龙娘想新表情的人。</p>
   <sub>社区同人项目，与 OpenAI 无官方隶属关系。<a href="LICENSE">代码与文档采用 MIT 许可</a> · <a href="docs/gpt-dragon-character.md">角色与图片说明</a></sub>
 </div>

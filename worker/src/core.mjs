@@ -5,7 +5,7 @@ import widgetHtml from './widget-generated.mjs';
 import { publicCatalog, readGithubSticker } from './github-source.mjs';
 
 export const TEMPLATE_URI = 'ui://chat-memes/gpt-sticker-github-v1.html';
-export const RENDERER_VERSION = '0.6.4';
+export const RENDERER_VERSION = '0.6.5';
 export const SERVER_INFO = {name:'chat-memes-images', version:RENDERER_VERSION};
 export const KNOWN_RESOURCE_URIS = [TEMPLATE_URI];
 export const catalog = publicCatalog;
